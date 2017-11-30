@@ -1,0 +1,1 @@
+With refind 0.11.2, a new feature displays a pop up message indicating when refind is scanning. It is annoying but as of yet there is no option to disable it.
